@@ -71,10 +71,10 @@ cp sm-ai-toolkit/rules/claude-md-system/context-templates/security.md \
 
 ## 📋 Role Templates Available
 
-- **staff-engineer.md** - Architecture, design, strategy work
+- **staff-engineer.md** - Architecture, design, strategy, building/implementing
 - **code-analyst.md** - Understanding existing code, finding patterns
 - **on-call.md** - Incident response, fast triage
-- **tech-lead.md** - Code/doc reviews, mentoring, guidance
+- **staff-review.md** - Peer reviews (code, docs, designs) as Staff Engineer
 
 ## 📦 Context Templates Available
 
